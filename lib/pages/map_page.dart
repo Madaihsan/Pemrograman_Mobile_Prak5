@@ -24,8 +24,8 @@ class _MapPageState extends State<MapPage> {
   final ApiService _apiService = ApiService();
   final MapController _mapController = MapController();
 
-  // TODO(Persiapan): Titik awal peta. Ganti dengan koordinat kampus masing-masing.
-  static const LatLng _initialCenter = LatLng(-7.2575, 112.7521);
+  // Titik awal peta diarahkan ke Kampus 3 UAD (Jl. Prof. Dr. Soepomo, Janturan).
+  static const LatLng _initialCenter = LatLng(-7.8070, 110.3900);
 
   List<LocationModel> _locations = [];
 
